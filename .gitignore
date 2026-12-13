@@ -16,3 +16,11 @@ api.zip
 *.mkv
 *.tfbackend
 crash.*
+
+evidence/
+*.rar
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.tfstate.*
